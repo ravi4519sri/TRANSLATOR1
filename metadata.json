@@ -1,0 +1,8 @@
+
+{
+  "name": "Bebabu: AI Transcribe & Translate",
+  "description": "Real-time audio transcription and live translation. A Bebabu brand tool.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
